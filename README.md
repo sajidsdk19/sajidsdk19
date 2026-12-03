@@ -1,6 +1,6 @@
 # Hi, I'm Sajid Khan 👋
 
-**CTO & Co-founder at [TechScape](https://techscape.pk)** · Co-founder of [SheDev](https://shedev.pk) · Islamabad, Pakistan
+**CTO & Co-founder at [TechScape](https://techscape.pk)** · Co-founder of [SheDev](https://shedev.pk), [LearnYourData](https://learnyourdata.com) and [ShareMyPassword](https://sharemypassword.com) · Islamabad, Pakistan
 
 I build web apps, e-commerce stores and games. I've been freelancing for 8 years as a Top Rated developer on [Upwork](https://www.upwork.com/freelancers/~01b601ef7db73a200f).
 
